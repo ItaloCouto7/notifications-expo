@@ -1,7 +1,7 @@
 import React from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
-import { Button, View, Text, StyleSheet, Image } from "react-native";
+import { Button, View, StyleSheet, Image, Text } from "react-native";
 import NotificationsScreen from "./NotificationScreen";
 import Logo from "./assets/logo.png";
 
@@ -17,8 +17,10 @@ function HomeScreen({ navigation }: any) {
     <View style={styles.container}>
       <Image
         source={Logo}
-        style={{ width: 300, height: 300, marginBottom: 80 }}
+        style={{ width: 250, height: 250, marginBottom: 50 }}
       />
+      <Text style={styles.title}>📱 FCD - Foco, Concentração e Disciplina</Text>
+
       <View style={styles.btn}>
         <Button
           title="Ir para Notificações"
@@ -34,7 +36,11 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator initialRouteName="Home">
-        <Stack.Screen name="Home" component={HomeScreen} />
+        <Stack.Screen
+          name="Home"
+          component={HomeScreen}
+          options={{ title: "Início" }}
+        />
         <Stack.Screen
           name="Notifications"
           component={NotificationsScreen}
@@ -54,10 +60,11 @@ const styles = StyleSheet.create({
     padding: 20,
   },
   title: {
-    fontSize: 22,
+    fontSize: 20,
     fontWeight: "bold",
     color: "#333",
     marginBottom: 25,
+    textAlign: "center",
   },
   btn: {
     width: "80%",
