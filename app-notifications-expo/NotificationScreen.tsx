@@ -13,7 +13,6 @@ Notifications.setNotificationHandler({
   }),
 });
 
-
 export default function App() {
   const notificationListener = useRef<Notifications.Subscription | null>(null);
   const responseListener = useRef<Notifications.Subscription | null>(null);
@@ -73,14 +72,14 @@ export default function App() {
 return (
   <View style={styles.container}>
     <Image source={Logo} style={{width: 300, height: 300, marginBottom: 80}}/>
-    <Text style={styles.title}>📱 App Notificações (Expo + TS)</Text>
+    <Text style={styles.title}>📱 Notificações (Expo + TS)</Text>
 
     <View style={styles.btn}>
       <Button title="Enviar agora" color={"#fff"} onPress={enviarAgora} />
     </View>
 
     <View style={styles.btn}>
-      <Button title="Agendar (5s)" color={"#fff"} onPress={agendar5s} />
+      <Button title="Agendar" color={"#fff"} onPress={agendar5s} />
     </View>
 
     <View style={styles.btn}>

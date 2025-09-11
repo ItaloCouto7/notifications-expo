@@ -2,7 +2,7 @@ import React from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { Button, View, Text, StyleSheet, Image } from "react-native";
-import NotificationsScreen from "./NotificationScreen"; 
+import NotificationsScreen from "./NotificationScreen";
 import Logo from "./assets/logo.png";
 
 type RootStackParamList = {
@@ -15,8 +15,10 @@ const Stack = createNativeStackNavigator<RootStackParamList>();
 function HomeScreen({ navigation }: any) {
   return (
     <View style={styles.container}>
-        <Image source={Logo} style={{ width: 300, height: 300, marginBottom: 80 }} />
-      <Text style={styles.title}>🏠 Tela Inicial</Text>
+      <Image
+        source={Logo}
+        style={{ width: 300, height: 300, marginBottom: 80 }}
+      />
       <View style={styles.btn}>
         <Button
           title="Ir para Notificações"
