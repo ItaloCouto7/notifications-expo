@@ -2,7 +2,7 @@ import React from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { Button, View, StyleSheet, Image, Text } from "react-native";
-import NotificationsScreen from "./NotificationScreen";
+import NotificationsScreen from "./screens/NotificationScreen";
 import Logo from "./assets/logo.png";
 
 type RootStackParamList = {
